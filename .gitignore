@@ -1,0 +1,12 @@
+# build output
+build/
+*.apk
+*.idsig
+# signing keys never go in the repo
+*.jks
+*.keystore
+*.p12
+# local stuff
+.idea/
+*.iml
+local.properties
